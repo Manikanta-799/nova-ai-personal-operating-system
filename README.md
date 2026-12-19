@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NOVA AI — Personal Life Operating System
 
 A full-stack productivity workspace for tasks, notes, daily progress and a command-based personal assistant.
@@ -69,3 +70,7 @@ NOVA_AI/
 3. Add calendar-based reminders and notification delivery.
 4. Connect a server-side LLM API for natural-language planning.
 5. Add automated tests and deploy the frontend/backend.
+=======
+# nova-ai-personal-operating-system
+An AI-powered personal productivity platform for task management, smart planning, notes, voice interaction and productivity analytics.
+>>>>>>> b972a1c94164518a899974422aee346aef303cfe
